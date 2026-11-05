@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Meta Ads Account Management</title>
+  <desc id="desc">Abstract dashboard illustration for Meta Ads account management and performance analysis.</desc>
+  <rect width="800" height="600" fill="#f4f5f7"/>
+  <rect x="72" y="72" width="656" height="456" rx="28" fill="#ffffff" stroke="#e7e9ee" stroke-width="3"/>
+  <rect x="112" y="116" width="180" height="18" rx="9" fill="#1e3a5f" opacity=".9"/>
+  <rect x="112" y="160" width="132" height="86" rx="16" fill="#e7eefb"/>
+  <rect x="264" y="160" width="132" height="86" rx="16" fill="#e6f6ec"/>
+  <rect x="416" y="160" width="132" height="86" rx="16" fill="#fff4e0"/>
+  <rect x="568" y="160" width="120" height="86" rx="16" fill="#eef0f3"/>
+  <path d="M122 425 C188 370 218 402 274 347 S370 384 432 302 S544 340 676 270" fill="none" stroke="#2b5278" stroke-width="10" stroke-linecap="round"/>
+  <path d="M122 425 C188 370 218 402 274 347 S370 384 432 302 S544 340 676 270 L676 466 L122 466 Z" fill="#2b5278" opacity=".08"/>
+  <circle cx="274" cy="347" r="10" fill="#2b5278"/>
+  <circle cx="432" cy="302" r="10" fill="#2b5278"/>
+  <circle cx="676" cy="270" r="10" fill="#2b5278"/>
+  <text x="112" y="292" fill="#0f172a" font-family="Arial, sans-serif" font-size="28" font-weight="700">ACCOUNT MANAGEMENT</text>
+  <text x="112" y="330" fill="#64748b" font-family="Arial, sans-serif" font-size="22">META ADS PERFORMANCE</text>
+</svg>
