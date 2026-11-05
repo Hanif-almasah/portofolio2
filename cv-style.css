@@ -494,6 +494,17 @@ body {
   margin-top: 4px;
   color: var(--muted);
 }
+.cv-account-cluster-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+.cv-account-cluster-gallery .cv-track-shot span {
+  margin-top: 0;
+  padding: 5px 3px;
+  font-size: 0.64rem;
+}
 .cv-feat-subs h5 {
   font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--navy-500); margin: 0 0 4px;
