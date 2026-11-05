@@ -452,6 +452,48 @@ body {
 .cv-badge.done { background: #eef0f3; color: #475569; }
 .cv-feat-desc { color: var(--navy-700); font-size: 0.95rem; margin: 0; }
 .cv-feat-subs { display: flex; flex-direction: column; gap: 10px; }
+.cv-account-clusters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cv-account-clusters-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--navy-500);
+  margin: 0;
+}
+.cv-account-cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.cv-account-cluster {
+  min-width: 0;
+  padding: 11px 12px;
+  background: var(--bg-alt);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.cv-account-cluster h6 {
+  margin: 0 0 5px;
+  color: var(--navy-900);
+  font-size: 0.82rem;
+}
+.cv-account-cluster p,
+.cv-account-cluster span {
+  display: block;
+  margin: 0;
+  color: var(--navy-700);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+.cv-account-cluster span {
+  margin-top: 4px;
+  color: var(--muted);
+}
 .cv-feat-subs h5 {
   font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--navy-500); margin: 0 0 4px;
@@ -547,6 +589,7 @@ body {
   .cv-feat { grid-template-columns: 1fr; }
   .cv-feat-img { min-height: 200px; }
   .cv-track-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cv-account-cluster-grid { grid-template-columns: 1fr; }
   .cv-tabs { display: flex; width: 100%; }
   .cv-tab { flex: 1; text-align: center; }
 }
