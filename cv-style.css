@@ -814,3 +814,76 @@ body {
   color: var(--navy-800);
 }
 
+
+/* ============ CERTIFICATES (kartu + keterangan) ============ */
+.cv-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+.cv-cert {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cv-cert:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+.cv-cert-thumb {
+  all: unset;
+  display: block;
+  cursor: pointer;
+  height: 210px;
+  background: var(--bg-alt);
+  overflow: hidden;
+}
+.cv-cert-thumb:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cv-cert-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.cv-cert-thumb:hover img { transform: scale(1.03); }
+.cv-cert-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.cv-cert-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cv-cert-issuer { font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+.cv-cert-year {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: #e7eefb;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.cv-cert-title { font-size: 0.98rem; font-weight: 700; line-height: 1.35; color: var(--navy-900); }
+.cv-cert-desc { font-size: 0.88rem; line-height: 1.55; color: var(--navy-600); }
+
+/* ============ TOOLS (di bawah About) ============ */
+.cv-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 28px;
+}
+.cv-tools-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--navy-700);
+  margin-right: 4px;
+}

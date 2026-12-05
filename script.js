@@ -327,7 +327,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ===== Meta Ads track-record gallery =====
-    document.querySelectorAll('.cv-track-shot').forEach(function(shot) {
+    document.querySelectorAll('.cv-track-shot, .cv-cert-thumb').forEach(function(shot) {
         shot.addEventListener('click', function() {
             openPortoModal(
                 shot.dataset.src,
