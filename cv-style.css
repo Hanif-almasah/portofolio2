@@ -887,3 +887,48 @@ body {
   color: var(--navy-700);
   margin-right: 4px;
 }
+
+/* ============ AKTIVITAS (foto bersama teman) ============ */
+.cv-act-intro {
+  max-width: 640px;
+  margin: -32px auto 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+.cv-act-grid {
+  column-count: 2;
+  column-gap: 20px;
+}
+.cv-act-item {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  cursor: pointer;
+  break-inside: avoid;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cv-act-item:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.cv-act-item:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; }
+.cv-act-item img { display: block; width: 100%; height: auto; }
+.cv-act-cap {
+  position: absolute;
+  left: 12px; bottom: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+@media (max-width: 520px) {
+  .cv-act-grid { column-count: 1; }
+}

@@ -38,6 +38,7 @@ Di `/admin` pilih **Sign In Using Access Token**. Jangan commit token ke repo.
 | `data/certificates.json` | Sertifikat |
 | `data/projects.json` | Project (kategori di file ini, tidak diedit lewat CMS) |
 | `data/riwayat.json` | Pengalaman kerja dan pendidikan |
+| `data/activities.json` | Foto aktivitas bersama teman (`img/aktivitas/`) |
 
 Gambar yang diunggah lewat CMS masuk ke `img/`. Kompres ke WebP dulu agar situs tetap cepat.
 Format teks: `**tebal**`, `*miring*`, `***tebal+miring***`.

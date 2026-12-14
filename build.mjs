@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
-const STATIC = ['style.css', 'cv-style.css', 'script.js', 'show_pic.html', 'show_video.html', 'img', 'files', 'video', 'admin'];
+const STATIC = ['style.css', 'cv-style.css', 'script.js', 'img', 'files', 'admin'];
 
 // ---------------------------------------------------------------- data
 function readJson(name) {
@@ -26,6 +26,7 @@ const skills = readJson('skills.json');
 const certs = readJson('certificates.json');
 const projects = readJson('projects.json');
 const riwayat = readJson('riwayat.json');
+const activities = readJson('activities.json');
 
 // ---------------------------------------------------------------- helpers
 const esc = (s) => String(s ?? '')
@@ -160,8 +161,7 @@ function renderNav() {
                 <li><a href="#about">About</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
                 <li><a href="#pendidikan">Riwayat</a></li>
-                <li><a href="show_video.html">Video</a></li>
-                <li><a href="show_pic.html">Galeri</a></li>
+                <li><a href="#aktivitas">Aktivitas</a></li>
             </ul>
         </div>
     </nav>`;
@@ -361,10 +361,29 @@ function renderTimeline(items) {
                     <div class="cv-tl-dot"></div>
                     <div class="cv-tl-card">
                         <h5>${esc(i.name)}</h5>
-                        <p class="cv-tl-meta">${[i.detail, i.period].filter(Boolean).map(esc).join(' · ')}</p>
+                        <p class="cv-tl-meta">${[i.detail, i.period].filter(Boolean).map(esc).join(' Â· ')}</p>
                     </div>
                 </div>`).join('\n                ')}
             </div>`;
+}
+
+function renderActivities() {
+  const items = list(activities.items);
+  if (!items.length) return '';
+  const cards = items.map((a) => `<button class="cv-act-item reveal" type="button" data-src="${attr(asset(a.image))}" data-caption="${attr(a.caption)}" data-desc="" aria-label="Lihat foto: ${attr(a.caption || a.alt)}">
+                    ${img(a.image, a.alt || a.caption)}
+                    ${a.caption ? `<span class="cv-act-cap">${esc(a.caption)}</span>` : ''}
+                </button>`).join('\n                ');
+  const intro = activities.intro ? `<p class="cv-act-intro reveal">${esc(activities.intro)}</p>` : '';
+  return `<section id="aktivitas" class="cv-section">
+        <div class="cv-container">
+            <h3 class="cv-section-title reveal">${esc(activities.title)}</h3>
+            ${intro}
+            <div class="cv-act-grid">
+                ${cards}
+            </div>
+        </div>
+    </section>`;
 }
 
 function renderPage() {
@@ -409,6 +428,9 @@ ${renderHead()}
         </div>
     </section>
 
+    <!-- ============ AKTIVITAS ============ -->
+    ${renderActivities()}
+
     <!-- ============ FOOTER ============ -->
     <footer class="cv-footer">
         <div class="cv-container">
@@ -416,7 +438,7 @@ ${renderHead()}
         </div>
     </footer>
 
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
 </body>
 </html>
 `;
@@ -430,7 +452,7 @@ console.log('Membangun index.html ...');
 fs.writeFileSync(path.join(DIST, 'index.html'), renderPage());
 
 const today = new Date().toISOString().slice(0, 10);
-const urls = ['', 'show_pic.html', 'show_video.html'].map((p) => `  <url>
+const urls = [''].map((p) => `  <url>
     <loc>${esc(`${base}/${p}`)}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
@@ -448,3 +470,4 @@ for (const name of STATIC) {
 }
 
 console.log(`Selesai -> ${path.relative(process.cwd(), DIST) || 'dist'}/`);
+

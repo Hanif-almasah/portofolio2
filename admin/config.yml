@@ -216,6 +216,24 @@ collections:
               - { name: link_url, label: Link (opsional), widget: string, required: false }
               - { name: link_text, label: Teks link, widget: string, required: false }
 
+      # ---------------- AKTIVITAS ----------------
+      - name: aktivitas
+        label: Aktivitas (foto bersama teman)
+        file: data/activities.json
+        fields:
+          - { name: title, label: Judul bagian, widget: string }
+          - { name: intro, label: Kalimat pengantar (opsional), widget: string, required: false }
+          - name: items
+            label: Foto
+            label_singular: Foto
+            widget: list
+            required: false
+            summary: "{{fields.caption}}"
+            fields:
+              - { name: image, label: Foto, widget: image }
+              - { name: caption, label: Keterangan singkat (mis. nama acara), widget: string, required: false }
+              - { name: alt, label: Deskripsi foto (untuk aksesibilitas), widget: string }
+
       # ---------------- RIWAYAT ----------------
       - name: riwayat
         label: Riwayat Kerja & Pendidikan
