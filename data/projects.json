@@ -1,8 +1,14 @@
 {
   "title": "Selected Projects",
   "categories": [
-    { "key": "dm", "label": "Digital Marketing" },
-    { "key": "it", "label": "IT Support" }
+    {
+      "key": "dm",
+      "label": "Digital Marketing"
+    },
+    {
+      "key": "it",
+      "label": "IT Support"
+    }
   ],
   "items": [
     {
@@ -10,69 +16,10 @@
       "title": "Meta Ads Account Management & Performance",
       "status_label": "Berjalan",
       "status_type": "active",
-      "image": "/img/account-management-october-2026.webp",
-      "image_alt": "Dashboard Meta Ads account management Oktober 2026",
-      "dashboard_frame": true,
-      "description": "Mengelola akun dan memantau campaign Meta Ads untuk beberapa produk dengan periode pengelolaan yang berbeda: Generos, CukaKurma selama dua bulan, dan ARFA selama satu bulan.",
-      "clusters_title": "Cluster akun & product yang dikelola",
-      "clusters": [
-        {
-          "name": "Akun Generos",
-          "product": "Generos",
-          "note": "Rekam jejak campaign",
-          "shots": [
-            {
-              "image": "/img/generos-dashboard-october-2026.webp",
-              "label": "Okt 2026",
-              "caption": "Generos — Oktober 2026",
-              "alt": "Dashboard Meta Ads Generos Oktober 2026",
-              "description": "Snapshot dashboard Meta Ads\nPeriode: 1–31 Oktober 2026\nSpend: Rp31.066.276\nAdd to cart: 387 · Purchases: 139 · Leads: 104"
-            },
-            {
-              "image": "/img/generos-dashboard-september-2026.webp",
-              "label": "Sep 2026",
-              "caption": "Generos — September 2026",
-              "alt": "Dashboard Meta Ads Generos September 2026",
-              "description": "Snapshot dashboard Meta Ads\nPeriode: 1–30 September 2026\nSpend: Rp63.080.072\nAdd to cart: 629 · Purchases: 38 · Leads: 107"
-            }
-          ]
-        },
-        {
-          "name": "Akun CukaKurma",
-          "product": "CukaKurma",
-          "note": "Account management · 2 bulan",
-          "shots": [
-            {
-              "image": "/img/account-management-september-2026.webp",
-              "label": "Sep 2026",
-              "caption": "CukaKurma — September 2026",
-              "alt": "Dashboard Meta Ads CukaKurma September 2026",
-              "description": "Snapshot dashboard Meta Ads\nPeriode: 1–30 September 2026\nSpend: Rp4.121.066\nAdd to cart: 139 · CPR: Rp29.648\nReach: 623.250 · Impressions: 849.465"
-            },
-            {
-              "image": "/img/account-management-august-2026.webp",
-              "label": "Agu 2026",
-              "caption": "CukaKurma — Agustus 2026",
-              "alt": "Dashboard Meta Ads CukaKurma Agustus 2026",
-              "description": "Snapshot dashboard Meta Ads\nPeriode: 1–31 Agustus 2026\nSpend: Rp9.397.915\nAdd to cart: 166 · CPR: Rp56.614\nReach: 77.899 · Impressions: 286.611"
-            }
-          ]
-        },
-        {
-          "name": "Akun ARFA",
-          "product": "ARFA",
-          "note": "Account management · 1 bulan",
-          "shots": [
-            {
-              "image": "/img/account-management-october-2026.webp",
-              "label": "Okt 2026",
-              "caption": "ARFA — Oktober 2026",
-              "alt": "Dashboard Meta Ads ARFA Oktober 2026",
-              "description": "Snapshot dashboard Meta Ads\nPeriode: 1–31 Oktober 2026\nSpend: Rp23.171.326\nAdd to cart: 941 · Purchases: 294 · Leads: 276\nReach tercatat: 935.911"
-            }
-          ]
-        }
-      ],
+      "image": "/img/projects/account-management.svg",
+      "image_alt": "Ilustrasi dashboard Meta Ads account management",
+      "dashboard_frame": false,
+      "description": "Mengelola akun dan memantau campaign Meta Ads untuk beberapa brand e-commerce dengan periode pengelolaan yang berbeda.",
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -85,22 +32,27 @@
         }
       ],
       "benefit": "Pengelolaan akun difokuskan pada kontrol performa, efisiensi biaya, dan pengambilan keputusan yang konsisten.",
-      "tags": ["Meta Ads", "Account Management", "Campaign Monitoring", "Optimization"]
+      "tags": [
+        "Meta Ads",
+        "Account Management",
+        "Campaign Monitoring",
+        "Optimization"
+      ]
     },
     {
       "category": "dm",
-      "title": "Meta Ads Performance — Generos",
+      "title": "Meta Ads Performance & Scaling",
       "status_label": "Rekam jejak",
       "status_type": "active",
-      "image": "/img/September 2026.webp",
-      "image_alt": "Dashboard performa Meta Ads Generos September 2026",
-      "dashboard_frame": true,
-      "description": "Mengelola dan mengoptimalkan campaign Meta Ads untuk produk Generos sebagai Advertiser, dengan fokus pada monitoring budget, evaluasi creative, dan peningkatan performa acquisition.",
+      "image": "/img/projects/meta-ads-performance.svg",
+      "image_alt": "Ilustrasi performa dan scaling campaign Meta Ads",
+      "dashboard_frame": false,
+      "description": "Mengelola dan mengoptimalkan campaign Meta Ads untuk brand e-commerce sebagai Advertiser, dengan fokus pada monitoring budget, evaluasi creative, dan peningkatan performa acquisition.",
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
           "items": [
-            "Menjalankan dan memonitor campaign Meta Ads untuk produk Generos",
+            "Menjalankan dan memonitor campaign Meta Ads untuk brand e-commerce",
             "Mengevaluasi budget, CPL, ROAS, revenue, dan closing rate",
             "Membaca tren bulanan melalui dashboard acquisition",
             "Mendukung keputusan scaling dan optimasi berbasis data"
@@ -109,52 +61,17 @@
         {
           "heading": "Sorotan performa",
           "items": [
-            "Desember 2025: Budget Rp150,70 juta · Revenue Rp203,18 juta · ROAS 1,3",
-            "Januari 2026: Budget Rp117,58 juta · Revenue Rp160,55 juta · ROAS 1,4",
-            "September 2026: Budget Rp62,91 juta · Revenue Rp98,25 juta · ROAS 1,56"
+            "ROAS meningkat sekitar 20% dalam beberapa bulan melalui optimasi creative dan pengaturan budget"
           ]
         }
       ],
       "benefit": "Performa campaign dibaca dari sisi cost, revenue, dan conversion — bukan hanya delivery iklan.",
-      "gallery_label": "Dokumentasi performa Meta Ads Generos",
-      "gallery": [
-        {
-          "image": "/img/agustus.webp",
-          "label": "Agu 2025",
-          "caption": "Generos — Agustus 2025",
-          "alt": "Performa Generos Agustus 2025",
-          "description": "Budget: Rp116,99 juta\nRevenue: Rp169,03 juta\nROAS: 1,4"
-        },
-        {
-          "image": "/img/november.webp",
-          "label": "Nov 2025",
-          "caption": "Generos — November 2025",
-          "alt": "Performa Generos November 2025",
-          "description": "Budget: Rp121,18 juta\nRevenue: Rp164,58 juta\nROAS: 1,4"
-        },
-        {
-          "image": "/img/desember.webp",
-          "label": "Des 2025",
-          "caption": "Generos — Desember 2025",
-          "alt": "Performa Generos Desember 2025",
-          "description": "Budget: Rp150,70 juta\nRevenue: Rp203,18 juta\nROAS: 1,3"
-        },
-        {
-          "image": "/img/januari.webp",
-          "label": "Jan 2026",
-          "caption": "Generos — Januari 2026",
-          "alt": "Performa Generos Januari 2026",
-          "description": "Budget: Rp117,58 juta\nRevenue: Rp160,55 juta\nROAS: 1,4"
-        },
-        {
-          "image": "/img/September 2026.webp",
-          "label": "Sep 2026",
-          "caption": "Generos — September 2026",
-          "alt": "Performa Generos September 2026",
-          "description": "Budget: Rp62,91 juta\nRevenue: Rp98,25 juta\nROAS: 1,56"
-        }
-      ],
-      "tags": ["Meta Ads", "Generos", "Performance Marketing", "Campaign Optimization"]
+      "tags": [
+        "Meta Ads",
+        "E-commerce",
+        "Performance Marketing",
+        "Campaign Optimization"
+      ]
     },
     {
       "category": "dm",
@@ -171,12 +88,16 @@
             "Alur pembuatan Campaign → Ad Set → Ad melalui API",
             "Pemetaan objective, budget, dan targeting ke parameter Meta",
             "Validasi respons API serta penanganan error",
-            "Template campaign reusable untuk setiap brand (Generos, Cukakurma)"
+            "Template campaign reusable untuk setiap brand"
           ]
         }
       ],
       "benefit": "Campaign dapat diluncurkan dalam hitungan menit tanpa setup manual berulang di Ads Manager.",
-      "tags": ["Python", "Meta Marketing API", "OAuth"]
+      "tags": [
+        "Python",
+        "Meta Marketing API",
+        "OAuth"
+      ]
     },
     {
       "category": "dm",
@@ -191,16 +112,19 @@
           "heading": "Ruang lingkup kerja",
           "items": [
             "Integrasi Meta Graph API untuk ekstraksi insight multi-akun",
-            "Normalisasi data ke format laporan (Generos & Cukakurma)",
-            "Penjadwalan laporan otomatis pada 09.30, 13.00, 16.00, dan 21.00",
+            "Normalisasi data ke format laporan multi-brand",
+            "Penjadwalan laporan otomatis beberapa kali sehari",
             "Penerapan threshold dan insight otomatis berdasarkan benchmark performa"
           ]
         }
       ],
       "benefit": "Tim memperoleh visibilitas performa iklan secara berkala untuk mendukung keputusan scale, maintain, atau optimasi.",
-      "tags": ["Python", "Meta Graph API", "Cron", "JSON"],
-      "link_url": "https://github.com/Hanif-almasah/portofolio2",
-      "link_text": "github.com/Hanif-almasah/portofolio2 →"
+      "tags": [
+        "Python",
+        "Meta Graph API",
+        "Cron",
+        "JSON"
+      ]
     },
     {
       "category": "it",
@@ -222,7 +146,12 @@
         }
       ],
       "benefit": "Pemilik usaha dapat mengelola inventaris barang bekas secara lebih terstruktur tanpa pencatatan manual.",
-      "tags": ["HTML", "CSS", "JavaScript", "PHP"],
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
+      ],
       "link_url": "https://github.com/Hanif-almasah/war_net",
       "link_text": "github.com/Hanif-almasah/war_net →"
     },
@@ -246,7 +175,12 @@
         }
       ],
       "benefit": "Perangkat desa memperoleh kanal aspirasi warga yang terpusat, terdokumentasi, dan lebih mudah ditindaklanjuti.",
-      "tags": ["HTML", "CSS", "JavaScript", "PHP"],
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
+      ],
       "link_url": "https://github.com/Hanif-almasah",
       "link_text": "github.com/Hanif-almasah →"
     },
@@ -271,7 +205,12 @@
         }
       ],
       "benefit": "Sekolah memiliki platform informasi resmi yang terstruktur untuk mendukung kebutuhan calon siswa dan orang tua.",
-      "tags": ["Laravel", "PHP", "MySQL", "Blade"],
+      "tags": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Blade"
+      ],
       "link_url": "https://github.com/Hanif-almasah",
       "link_text": "github.com/Hanif-almasah →"
     }
