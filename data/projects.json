@@ -1,16 +1,25 @@
 {
   "title": "Selected Projects",
-  "categories": [
-    {
-      "key": "dm",
-      "label": "Digital Marketing"
-    },
-    {
-      "key": "it",
-      "label": "IT Support"
-    }
-  ],
   "items": [
+    {
+      "category": "it",
+      "title": "Simply ads",
+      "status_label": "Development",
+      "status_type": "active",
+      "image": "/img/pasted-image-1797239196670.png",
+      "image_alt": "Tampilan dasboard Simply ads",
+      "dashboard_frame": false,
+      "description": "Simply ads adalah Aplikasi Saas Berbasi Web untuk Memudahkan Manage Iklan, Monitoring dan Reporting Iklan didalam 1 dasboard. alih alih kita memantau akun 1 persatu, kenapa tidak di buat di 1 dashboard saja? Di Website ini Kita bisa Manage Akun iklan dari Level Bisnis Manager Hingga level Iklan. \n\nDengan Menggunakan Laravel membuat Website ini menjadi Makin responsive dan lancar. Responsive? di ads manager hanya bisa dibuka di laptop/device desktop, Website ini sudah bisa di gunakan di Smartphone. memudahkan monitoring tanpa harus bawa bawa laptop  .\n\naplikasi ini masih tahap development dan masih free to use. cobain dan beri feedback",
+      "clusters_title": "",
+      "clusters": [],
+      "sections": [],
+      "benefit": "",
+      "gallery_label": "",
+      "gallery": [],
+      "tags": [],
+      "link_url": "https://github.com/Hanif-almasah/SimplyAds",
+      "link_text": ""
+    },
     {
       "category": "dm",
       "title": "Meta Ads Account Management & Performance",
@@ -20,6 +29,8 @@
       "image_alt": "Ilustrasi dashboard Meta Ads account management",
       "dashboard_frame": false,
       "description": "Mengelola akun dan memantau campaign Meta Ads untuk beberapa brand e-commerce dengan periode pengelolaan yang berbeda.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -32,12 +43,16 @@
         }
       ],
       "benefit": "Pengelolaan akun difokuskan pada kontrol performa, efisiensi biaya, dan pengambilan keputusan yang konsisten.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "Meta Ads",
         "Account Management",
         "Campaign Monitoring",
         "Optimization"
-      ]
+      ],
+      "link_url": "",
+      "link_text": ""
     },
     {
       "category": "dm",
@@ -48,6 +63,8 @@
       "image_alt": "Ilustrasi performa dan scaling campaign Meta Ads",
       "dashboard_frame": false,
       "description": "Mengelola dan mengoptimalkan campaign Meta Ads untuk brand e-commerce sebagai Advertiser, dengan fokus pada monitoring budget, evaluasi creative, dan peningkatan performa acquisition.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -66,12 +83,16 @@
         }
       ],
       "benefit": "Performa campaign dibaca dari sisi cost, revenue, dan conversion — bukan hanya delivery iklan.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "Meta Ads",
         "E-commerce",
         "Performance Marketing",
         "Campaign Optimization"
-      ]
+      ],
+      "link_url": "",
+      "link_text": ""
     },
     {
       "category": "dm",
@@ -80,7 +101,10 @@
       "status_type": "live",
       "image": "/img/projects/meta-ads-create.svg",
       "image_alt": "Meta Ads Create Campaign",
+      "dashboard_frame": false,
       "description": "Aplikasi berbasis Graph API untuk membuat campaign, ad set, dan creative Meta Ads dengan parameter yang terstruktur.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -93,11 +117,15 @@
         }
       ],
       "benefit": "Campaign dapat diluncurkan dalam hitungan menit tanpa setup manual berulang di Ads Manager.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "Python",
         "Meta Marketing API",
         "OAuth"
-      ]
+      ],
+      "link_url": "",
+      "link_text": ""
     },
     {
       "category": "dm",
@@ -106,7 +134,10 @@
       "status_type": "live",
       "image": "/img/projects/meta-automation.svg",
       "image_alt": "Meta Automation Reporting",
+      "dashboard_frame": false,
       "description": "Pipeline otomasi untuk menarik insight Meta Ads seperti ROAS, CPA, CPL, dan AddToCart, kemudian menyusunnya menjadi laporan harian yang konsisten.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -119,12 +150,16 @@
         }
       ],
       "benefit": "Tim memperoleh visibilitas performa iklan secara berkala untuk mendukung keputusan scale, maintain, atau optimasi.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "Python",
         "Meta Graph API",
         "Cron",
         "JSON"
-      ]
+      ],
+      "link_url": "",
+      "link_text": ""
     },
     {
       "category": "it",
@@ -133,7 +168,10 @@
       "status_type": "done",
       "image": "/img/warnet.webp",
       "image_alt": "Website Warnet",
+      "dashboard_frame": false,
       "description": "Platform web untuk menampilkan dan mengelola inventaris barang bekas (warnet/usaha kecil) secara terstruktur.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -146,6 +184,8 @@
         }
       ],
       "benefit": "Pemilik usaha dapat mengelola inventaris barang bekas secara lebih terstruktur tanpa pencatatan manual.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "HTML",
         "CSS",
@@ -162,7 +202,10 @@
       "status_type": "done",
       "image": "/img/ko_san.webp",
       "image_alt": "Website Ko-san",
+      "dashboard_frame": false,
       "description": "Aplikasi kotak saran digital yang memudahkan warga menyampaikan aspirasi secara anonim dan terstruktur.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja",
@@ -175,6 +218,8 @@
         }
       ],
       "benefit": "Perangkat desa memperoleh kanal aspirasi warga yang terpusat, terdokumentasi, dan lebih mudah ditindaklanjuti.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "HTML",
         "CSS",
@@ -191,7 +236,10 @@
       "status_type": "done",
       "image": "/img/Smk_darussalam.webp",
       "image_alt": "Website Profil Sekolah",
+      "dashboard_frame": false,
       "description": "Situs profil sekolah berbasis Laravel yang menyajikan informasi kegiatan, fasilitas, dan PPDB secara terstruktur.",
+      "clusters_title": "",
+      "clusters": [],
       "sections": [
         {
           "heading": "Ruang lingkup kerja (arsitektur MVC)",
@@ -205,6 +253,8 @@
         }
       ],
       "benefit": "Sekolah memiliki platform informasi resmi yang terstruktur untuk mendukung kebutuhan calon siswa dan orang tua.",
+      "gallery_label": "",
+      "gallery": [],
       "tags": [
         "Laravel",
         "PHP",
@@ -213,6 +263,16 @@
       ],
       "link_url": "https://github.com/Hanif-almasah",
       "link_text": "github.com/Hanif-almasah →"
+    }
+  ],
+  "categories": [
+    {
+      "key": "dm",
+      "label": "Digital Marketing"
+    },
+    {
+      "key": "it",
+      "label": "IT Support"
     }
   ]
 }
