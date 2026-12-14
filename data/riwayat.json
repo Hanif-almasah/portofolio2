@@ -1,0 +1,24 @@
+{
+  "title": "Pengalaman Profesional & Pendidikan",
+  "work_title": "Pengalaman Profesional",
+  "work": [
+    {
+      "name": "PT. Digi Herba Nusantara",
+      "detail": "Meta Ads & Performance Marketing Specialist",
+      "period": "Jun 2024 — Sekarang"
+    }
+  ],
+  "education_title": "Pendidikan",
+  "education": [
+    {
+      "name": "Universitas Pamulang",
+      "detail": "Teknik Informatika",
+      "period": "2023 — Sekarang"
+    },
+    {
+      "name": "SMK Muhammadiyah 3",
+      "detail": "Teknik Komputer & Jaringan",
+      "period": "2020 — 2023"
+    }
+  ]
+}

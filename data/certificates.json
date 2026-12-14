@@ -1,0 +1,40 @@
+{
+  "title": "Sertifikat",
+  "items": [
+    {
+      "image": "/img/Sertifikat/Siswa_terbaik.webp",
+      "title": "Siswa Terbaik Kompetensi Keahlian TKJ",
+      "issuer": "SMK Muhammadiyah 3 Kota Tangerang Selatan",
+      "year": "2023",
+      "description": "Penghargaan siswa terbaik kelas XII Kompetensi Keahlian Teknik Komputer dan Jaringan, Tahun Pelajaran 2022/2023."
+    },
+    {
+      "image": "/img/Sertifikat/Wisuda_Peserta_2023.webp",
+      "title": "Sertifikat Wisuda (Peserta)",
+      "issuer": "SMK Muhammadiyah 3 Kota Tangerang Selatan",
+      "year": "2023",
+      "description": "Peserta Wisuda Tahun Pelajaran 2022/2023, Angkatan ke-12."
+    },
+    {
+      "image": "/img/Sertifikat/Magang.webp",
+      "title": "Sertifikat Magang",
+      "issuer": "PT Digi Herba Nusantara",
+      "year": "",
+      "description": "Program magang yang diselesaikan di PT Digi Herba Nusantara."
+    },
+    {
+      "image": "/img/Sertifikat/CCNA_Switching_Routing_Wireless.webp",
+      "title": "CCNA: Switching, Routing, and Wireless Essentials",
+      "issuer": "Cisco Networking Academy · Universitas Pamulang",
+      "year": "2026",
+      "description": "Kursus jaringan Cisco (CCNA) yang diselenggarakan Universitas Pamulang melalui Cisco Networking Academy."
+    },
+    {
+      "image": "/img/Sertifikat/LPKKS_Kredensial_Mikro.webp",
+      "title": "Sertifikat Pelatihan Kredensial Mikro",
+      "issuer": "LPKKS Universitas Pamulang · FILKOM · Cisco",
+      "year": "2026",
+      "description": "Pelatihan 70 JP (25–30 Agustus 2026) pada program Switching, Routing, dan Wireless Essentials."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "section_title": "Pengalaman & Proyek Pilihan",
+  "groups": [
+    {
+      "title": "Digital Marketing",
+      "cards": [
+        {
+          "icon": "bullseye",
+          "title": "Account Management",
+          "text": "Mengelola akun Meta Ads secara end-to-end, mulai dari penataan struktur akun, setup campaign, monitoring delivery, hingga evaluasi hasil."
+        },
+        {
+          "icon": "chart-line",
+          "title": "Campaign Optimization",
+          "text": "Mengoptimalkan CPL, ROAS, CPA, CTR, dan conversion melalui evaluasi budget serta penyesuaian campaign berdasarkan data."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Creative & Funnel Strategy",
+          "text": "Mengevaluasi angle, hook, format creative, dan alur funnel agar pesan iklan relevan dengan audiens serta mendukung target conversion."
+        },
+        {
+          "icon": "file-waveform",
+          "title": "Reporting & Optimization",
+          "text": "Menyusun insight performa secara terstruktur dan menerjemahkan data menjadi rekomendasi scale, maintain, atau optimasi campaign."
+        }
+      ]
+    },
+    {
+      "title": "IT Support",
+      "cards": [
+        {
+          "icon": "server",
+          "title": "System Administration",
+          "text": "Membangun, mengonfigurasi, dan mengelola server berbasis **Debian** untuk kebutuhan Web Server, DHCP, DNS, dan FTP."
+        },
+        {
+          "icon": "network-wired",
+          "title": "Network Management",
+          "text": "Merancang infrastruktur jaringan dan mengelola bandwidth menggunakan perangkat **Mikrotik** sesuai kebutuhan operasional."
+        },
+        {
+          "icon": "code",
+          "title": "Web Development",
+          "text": "Mengembangkan aplikasi web menggunakan HTML, CSS, JavaScript, dan PHP dengan perhatian pada struktur, fungsionalitas, serta pengalaman pengguna."
+        },
+        {
+          "icon": "screwdriver-wrench",
+          "title": "Troubleshooting",
+          "text": "Mendiagnosis dan menyelesaikan kendala teknis pada sistem maupun jaringan, termasuk laptop, printer, dan router."
+        }
+      ]
+    }
+  ]
+}

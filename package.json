@@ -1,0 +1,9 @@
+{
+  "name": "portofolio2",
+  "private": true,
+  "description": "Portofolio statis. Konten di data/*.json (diedit lewat /admin), halaman dibuat oleh build.mjs.",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && python -m http.server 8080 --directory dist --bind 127.0.0.1"
+  }
+}

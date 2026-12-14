@@ -1,0 +1,246 @@
+backend:
+  name: github
+  repo: Hanif-almasah/portofolio2
+  branch: main
+
+# Folder gambar di repo & alamat publiknya di situs
+media_folder: /img
+public_folder: /img
+
+collections:
+  - name: halaman
+    label: Konten Situs
+    label_singular: Konten
+    files:
+      # ---------------- PENGATURAN SITUS ----------------
+      - name: situs
+        label: Pengaturan Situs & SEO
+        file: data/site.json
+        fields:
+          - { name: url, label: Alamat situs (tanpa garis miring di akhir), widget: string, hint: "Contoh: https://www.almasa.my.id. Dipakai untuk canonical, sitemap, dan pratinjau link." }
+          - { name: title, label: Judul halaman (tab browser & Google), widget: string }
+          - { name: description, label: Deskripsi singkat (muncul di Google), widget: text }
+          - { name: og_image, label: Gambar pratinjau link (WhatsApp/sosmed), widget: image, hint: "Disarankan JPG/PNG, bukan WebP." }
+          - name: knows_about
+            label: Kata kunci keahlian (untuk SEO)
+            label_singular: Kata kunci
+            widget: list
+            required: false
+            field: { name: keyword, label: Kata kunci, widget: string }
+          - { name: footer, label: Teks footer, widget: string }
+
+      # ---------------- PROFIL ----------------
+      - name: profil
+        label: Profil (Hero & About)
+        file: data/profile.json
+        fields:
+          - { name: eyebrow, label: Teks kecil di atas nama, widget: string }
+          - { name: name, label: Nama, widget: string }
+          - { name: role, label: Jabatan, widget: string }
+          - { name: intro, label: Kalimat pengantar (di bawah jabatan), widget: text }
+          - { name: photo, label: Foto profil, widget: image }
+          - { name: github, label: Link GitHub, widget: string, required: false }
+          - { name: instagram, label: Link Instagram, widget: string, required: false }
+          - { name: linkedin, label: Link LinkedIn, widget: string, required: false }
+          - { name: about_title, label: Judul bagian About, widget: string }
+          - name: about_text
+            label: Teks About
+            widget: text
+            hint: "Format: **tebal**, *miring*, ***tebal+miring***. Enter = baris baru."
+          - name: stats
+            label: Angka sorotan (kotak di bawah About)
+            label_singular: Sorotan
+            widget: list
+            required: false
+            summary: "{{fields.number}} — {{fields.label}}"
+            fields:
+              - { name: number, label: Angka / kata besar, widget: string }
+              - { name: label, label: Keterangan, widget: string }
+          - { name: tools_label, label: Label daftar tools, widget: string }
+          - name: tools
+            label: Daftar tools
+            label_singular: Tool
+            widget: list
+            required: false
+            field: { name: tool, label: Nama tool, widget: string }
+
+      # ---------------- SKILL ----------------
+      - name: skill
+        label: Skill (kartu per bidang)
+        file: data/skills.json
+        fields:
+          - { name: section_title, label: Judul bagian Portfolio, widget: string }
+          - name: groups
+            label: Bidang
+            label_singular: Bidang
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Nama bidang, widget: string }
+              - name: cards
+                label: Kartu skill
+                label_singular: Skill
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - name: icon
+                    label: Ikon
+                    widget: select
+                    options:
+                      - { label: Target, value: bullseye }
+                      - { label: Grafik naik, value: chart-line }
+                      - { label: Lampu ide, value: lightbulb }
+                      - { label: Laporan, value: file-waveform }
+                      - { label: Server, value: server }
+                      - { label: Jaringan, value: network-wired }
+                      - { label: Kode, value: code }
+                      - { label: Obeng & kunci, value: screwdriver-wrench }
+                      - { label: Database, value: database }
+                      - { label: Perangkat/Laptop, value: laptop-code }
+                      - { label: Desain, value: pen-ruler }
+                      - { label: Video, value: video }
+                      - { label: Iklan/Megafon, value: bullhorn }
+                      - { label: Pengguna, value: users }
+                      - { label: Roda gigi, value: gear }
+                      - { label: Keamanan, value: shield-halved }
+                  - { name: title, label: Judul, widget: string }
+                  - name: text
+                    label: Deskripsi
+                    widget: text
+                    hint: "Format: **tebal**, *miring*."
+
+      # ---------------- SERTIFIKAT ----------------
+      - name: sertifikat
+        label: Sertifikat
+        file: data/certificates.json
+        fields:
+          - { name: title, label: Judul bagian, widget: string }
+          - name: items
+            label: Daftar sertifikat
+            label_singular: Sertifikat
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: image, label: Gambar sertifikat, widget: image }
+              - { name: title, label: Judul sertifikat, widget: string }
+              - { name: issuer, label: Penerbit, widget: string, required: false }
+              - { name: year, label: Tahun, widget: string, required: false }
+              - { name: description, label: Keterangan, widget: text }
+
+      # ---------------- PROJECT ----------------
+      - name: project
+        label: Project
+        file: data/projects.json
+        fields:
+          - { name: title, label: Judul bagian, widget: string }
+          - name: items
+            label: Daftar project
+            label_singular: Project
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - name: category
+                label: Kategori (tab)
+                widget: select
+                options:
+                  - { label: Digital Marketing, value: dm }
+                  - { label: IT Support, value: it }
+              - { name: title, label: Judul project, widget: string }
+              - { name: status_label, label: Teks status (mis. Berjalan, Aktif, Selesai), widget: string }
+              - name: status_type
+                label: Warna status
+                widget: select
+                options:
+                  - { label: Biru (Berjalan / Rekam jejak), value: active }
+                  - { label: Hijau (Aktif), value: live }
+                  - { label: Abu-abu (Selesai), value: done }
+              - { name: image, label: Gambar utama, widget: image }
+              - { name: image_alt, label: Deskripsi gambar (untuk aksesibilitas & SEO), widget: string }
+              - { name: dashboard_frame, label: Gambar berupa screenshot dashboard (ditampilkan utuh, tidak dipotong), widget: boolean, default: false, required: false }
+              - { name: description, label: Deskripsi singkat, widget: text }
+              - { name: clusters_title, label: Judul daftar akun (opsional), widget: string, required: false }
+              - name: clusters
+                label: Daftar akun / produk (opsional)
+                label_singular: Akun
+                widget: list
+                required: false
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: Nama akun, widget: string }
+                  - { name: product, label: Produk, widget: string }
+                  - { name: note, label: Catatan singkat, widget: string }
+                  - name: shots
+                    label: Screenshot
+                    label_singular: Screenshot
+                    widget: list
+                    summary: "{{fields.caption}}"
+                    fields:
+                      - { name: image, label: Gambar, widget: image }
+                      - { name: label, label: Label kecil (mis. Okt 2026), widget: string }
+                      - { name: caption, label: Judul popup, widget: string }
+                      - { name: alt, label: Deskripsi gambar, widget: string }
+                      - { name: description, label: Keterangan popup (Enter = baris baru), widget: text }
+              - name: sections
+                label: Daftar poin (mis. Ruang lingkup kerja)
+                label_singular: Kelompok poin
+                widget: list
+                required: false
+                summary: "{{fields.heading}}"
+                fields:
+                  - { name: heading, label: Judul kelompok, widget: string }
+                  - name: items
+                    label: Poin
+                    label_singular: Poin
+                    widget: list
+                    field: { name: point, label: Poin, widget: string }
+              - { name: benefit, label: Kalimat manfaat / hasil (kotak sorotan), widget: text, required: false }
+              - { name: gallery_label, label: Nama galeri (aksesibilitas), widget: string, required: false }
+              - name: gallery
+                label: Galeri screenshot (opsional)
+                label_singular: Screenshot
+                widget: list
+                required: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { name: image, label: Gambar, widget: image }
+                  - { name: label, label: Label kecil (mis. Agu 2025), widget: string }
+                  - { name: caption, label: Judul popup, widget: string }
+                  - { name: alt, label: Deskripsi gambar, widget: string }
+                  - { name: description, label: Keterangan popup (Enter = baris baru), widget: text }
+              - name: tags
+                label: Tag teknologi
+                label_singular: Tag
+                widget: list
+                required: false
+                field: { name: tag, label: Tag, widget: string }
+              - { name: link_url, label: Link (opsional), widget: string, required: false }
+              - { name: link_text, label: Teks link, widget: string, required: false }
+
+      # ---------------- RIWAYAT ----------------
+      - name: riwayat
+        label: Riwayat Kerja & Pendidikan
+        file: data/riwayat.json
+        fields:
+          - { name: title, label: Judul bagian, widget: string }
+          - { name: work_title, label: Judul daftar pengalaman kerja, widget: string }
+          - name: work
+            label: Pengalaman kerja
+            label_singular: Pekerjaan
+            widget: list
+            required: false
+            summary: "{{fields.name}} — {{fields.detail}}"
+            fields:
+              - { name: name, label: Perusahaan, widget: string }
+              - { name: detail, label: Posisi, widget: string }
+              - { name: period, label: Periode, widget: string }
+          - { name: education_title, label: Judul daftar pendidikan, widget: string }
+          - name: education
+            label: Pendidikan
+            label_singular: Pendidikan
+            widget: list
+            required: false
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Sekolah / Universitas, widget: string }
+              - { name: detail, label: Jurusan, widget: string }
+              - { name: period, label: Periode, widget: string }

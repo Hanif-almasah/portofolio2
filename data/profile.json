@@ -1,0 +1,19 @@
+{
+  "eyebrow": "Digital Marketing · Meta Ads",
+  "name": "Hanif Almasah",
+  "role": "Meta Ads & Performance Marketing Specialist",
+  "intro": "Mengelola campaign Meta Ads berbasis data, memantau performa acquisition, dan menerjemahkan insight menjadi keputusan optimasi yang terukur.",
+  "photo": "/img/profil_fix.webp",
+  "github": "https://github.com/Hanif-almasah",
+  "instagram": "https://instagram.com/almasa.sih",
+  "linkedin": "https://www.linkedin.com/in/hanifalmasah/",
+  "about_title": "About Me",
+  "about_text": "Saya adalah praktisi Digital Marketing yang membangun kompetensi secara mandiri melalui pengalaman praktis dalam mengelola campaign Meta Ads. Fokus saya mencakup account management, campaign monitoring, creative evaluation, dan optimasi berbasis data untuk mendukung acquisition serta pertumbuhan revenue. Dengan fondasi teknis di bidang IT, saya mampu memahami proses digital secara menyeluruh dan menghubungkan kebutuhan marketing dengan eksekusi yang terukur.",
+  "stats": [
+    { "number": "2+", "label": "Tahun Pengalaman Digital Marketing" },
+    { "number": "Meta Ads", "label": "Account Management" },
+    { "number": "Optimization", "label": "Campaign Monitoring & Reporting" }
+  ],
+  "tools_label": "Tools",
+  "tools": ["Meta Ads Manager", "Meta Graph API", "Python", "Canva", "CapCut", "Gemini"]
+}
