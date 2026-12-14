@@ -13,7 +13,7 @@ const STATIC = ['style.css', 'cv-style.css', 'script.js', 'img', 'files', 'admin
 function readJson(name) {
   const file = path.join(ROOT, 'data', name);
   try {
-    return JSON.parse(fs.readFileSync(file, 'utf8'));
+    return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
   } catch (err) {
     console.error(`\nGagal membaca data/${name}: ${err.message}\nPeriksa format JSON-nya (koma, kutip, kurung).`);
     process.exit(1);
@@ -367,13 +367,30 @@ function renderTimeline(items) {
             </div>`;
 }
 
+const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+
+// "2026-05-12" -> "12 Mei 2026", "2026-05" -> "Mei 2026". Format lain ditampilkan apa adanya.
+function formatDate(v) {
+  const s = String(v ?? '').trim();
+  const m = s.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?/);
+  if (!m || +m[2] < 1 || +m[2] > 12) return s;
+  return [m[3] ? String(+m[3]) : '', BULAN[+m[2] - 1], m[1]].filter(Boolean).join(' ');
+}
+
 function renderActivities() {
   const items = list(activities.items);
   if (!items.length) return '';
-  const cards = items.map((a) => `<button class="cv-act-item reveal" type="button" data-src="${attr(asset(a.image))}" data-caption="${attr(a.caption)}" data-desc="" aria-label="Lihat foto: ${attr(a.caption || a.alt)}">
+  const cards = items.map((a) => {
+    const date = formatDate(a.date);
+    const label = [a.caption, date].filter(Boolean).join(' · ');
+    const cap = (a.caption || date)
+      ? `<span class="cv-act-cap">${a.caption ? esc(a.caption) : ''}${a.caption && date ? ' · ' : ''}${date ? `<time datetime="${attr(String(a.date).trim())}">${esc(date)}</time>` : ''}</span>`
+      : '';
+    return `<button class="cv-act-item reveal" type="button" data-src="${attr(asset(a.image))}" data-caption="${attr(a.caption || date)}" data-desc="${attr(a.caption && date ? date : '')}" aria-label="Lihat foto: ${attr(label || a.alt)}">
                     ${img(a.image, a.alt || a.caption)}
-                    ${a.caption ? `<span class="cv-act-cap">${esc(a.caption)}</span>` : ''}
-                </button>`).join('\n                ');
+                    ${cap}
+                </button>`;
+  }).join('\n                ');
   const intro = activities.intro ? `<p class="cv-act-intro reveal">${esc(activities.intro)}</p>` : '';
   return `<section id="aktivitas" class="cv-section">
         <div class="cv-container">

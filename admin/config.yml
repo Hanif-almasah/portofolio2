@@ -232,6 +232,12 @@ collections:
             fields:
               - { name: image, label: Foto, widget: image }
               - { name: caption, label: Keterangan singkat (mis. nama acara), widget: string, required: false }
+              - name: date
+                label: Tanggal foto
+                widget: string
+                required: false
+                hint: "Tulis tahun-bulan-tanggal, contoh 2026-05-12. Boleh hanya bulan: 2026-05. Kosongkan kalau tidak ingin menampilkan tanggal."
+                pattern: ['^\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$', "Format harus 2026-05-12 atau 2026-05"]
               - { name: alt, label: Deskripsi foto (untuk aksesibilitas), widget: string }
 
       # ---------------- RIWAYAT ----------------
