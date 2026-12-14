@@ -7,9 +7,6 @@ backend:
 media_folder: /img
 public_folder: /img
 
-site_url: /
-display_url: /
-
 collections:
   # ---------------------------------------------------------------
   - name: halaman
