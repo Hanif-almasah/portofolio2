@@ -1,0 +1,11 @@
+{
+  "heading": "Riwayat Pendidikan & Pengalaman",
+  "work": [
+    { "place": "PT. Digi Herba Nusantara", "role": "Meta Advertiser Specialist", "period": "Juni 2024 - Sekarang" },
+    { "place": "PT. Serasi Manunggal Sejahtera", "role": "Cleaning Service", "period": "September 2023 - Juni 2024" }
+  ],
+  "education": [
+    { "school": "Universitas Pamulang", "major": "Teknik Informatika", "period": "2023 - Sekarang" },
+    { "school": "SMK Muhammadiyah 3", "major": "Teknik Komputer dan Jaringan", "period": "2020 - 2023" }
+  ]
+}

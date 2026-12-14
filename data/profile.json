@@ -1,0 +1,16 @@
+{
+  "name": "Hanif Almasah",
+  "role": "Meta Advertiser",
+  "photo": "/img/profil-formal.png",
+  "cv": "/files/CV_Hanif_Almasah.pdf",
+  "github": "https://github.com/Hanif-almasah",
+  "instagram": "https://instagram.com/almasa.sih",
+  "linkedin": "https://www.linkedin.com/in/hanifalmasah/",
+  "about_title": "About Me",
+  "about_text": "Lulusan TKJ dengan predikat Siswa Terbaik yang kini berkarir di **Digital Marketing**.\nDua tahun terakhir saya habiskan untuk merancang strategi konten berbasis data, mengelola visual kreatif, dan menjalankan ***Campaign Meta Ads*** dengan budget ratusan juta rupiah. Latar belakang teknis dari TKJ ternyata cukup membantu — saya bisa *troubleshoot* hal-hal yang biasanya jadi *bottleneck* di tim kreatif.",
+  "highlights": [
+    { "title": "2+ Tahun", "caption": "Pengalaman Digital Marketing" },
+    { "title": "IT", "caption": "Paham Dengan IT Support" },
+    { "title": "Tools - AI", "caption": "Up-to-date dengan alat dan teknologi AI" }
+  ]
+}

@@ -1,0 +1,124 @@
+backend:
+  name: github
+  repo: Hanif-almasah/portofolio2
+  branch: main
+
+# Folder penyimpanan gambar di repo & alamat publiknya di situs
+media_folder: /img
+public_folder: /img
+
+site_url: /
+display_url: /
+
+collections:
+  # ---------------------------------------------------------------
+  - name: halaman
+    label: Konten Situs
+    label_singular: Konten
+    files:
+      # ---------------- PROFIL ----------------
+      - name: profil
+        label: Profil (Hero & About)
+        file: data/profile.json
+        fields:
+          - { name: name, label: Nama, widget: string }
+          - { name: role, label: Jabatan (di bawah nama), widget: string }
+          - { name: photo, label: Foto Profil, widget: image }
+          - name: cv
+            label: File CV (PDF)
+            widget: file
+            media_folder: /files
+            public_folder: /files
+          - { name: github, label: Link GitHub, widget: string }
+          - { name: instagram, label: Link Instagram, widget: string }
+          - { name: linkedin, label: Link LinkedIn, widget: string }
+          - { name: about_title, label: Judul bagian About, widget: string }
+          - name: about_text
+            label: Teks About
+            widget: text
+            hint: "Format: **tebal**, *miring*, ***tebal+miring***. Enter = baris baru."
+          - name: highlights
+            label: Highlight (kotak kecil di bawah About)
+            widget: list
+            summary: "{{fields.title}} — {{fields.caption}}"
+            fields:
+              - { name: title, label: Judul, widget: string }
+              - { name: caption, label: Keterangan, widget: string }
+
+      # ---------------- PORTFOLIO ----------------
+      - name: portfolio
+        label: Pengalaman & Project
+        file: data/portfolio.json
+        fields:
+          - { name: heading, label: Judul bagian, widget: string }
+          - name: sections
+            label: Kelompok (mis. Digital Marketing, IT Support)
+            label_singular: Kelompok
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Nama kelompok, widget: string }
+              - { name: skill_label, label: Judul kolom kiri tabel, widget: string, default: Skill }
+              - name: rows
+                label: Daftar skill (teks)
+                label_singular: Skill
+                widget: list
+                required: false
+                summary: "{{fields.skill}}"
+                fields:
+                  - { name: skill, label: Nama skill, widget: string }
+                  - name: text
+                    label: Pengalaman
+                    widget: text
+                    hint: "Format: **tebal**, *miring*."
+              - name: galleries
+                label: Galeri gambar (sertifikat / project)
+                label_singular: Galeri
+                widget: list
+                required: false
+                summary: "{{fields.skill}}"
+                fields:
+                  - { name: skill, label: Nama galeri (mis. Sertifikat, Project), widget: string }
+                  - name: is_certificate
+                    label: Tampilan sertifikat (gambar landscape)?
+                    widget: boolean
+                    default: false
+                  - name: items
+                    label: Item
+                    label_singular: Item
+                    widget: list
+                    summary: "{{fields.caption}}"
+                    fields:
+                      - { name: image, label: Gambar, widget: image }
+                      - { name: caption, label: Judul / keterangan singkat, widget: string }
+                      - name: description
+                        label: Deskripsi (muncul di popup, opsional)
+                        widget: text
+                        required: false
+
+      # ---------------- RIWAYAT ----------------
+      - name: riwayat
+        label: Riwayat Kerja & Pendidikan
+        file: data/riwayat.json
+        fields:
+          - { name: heading, label: Judul bagian, widget: string }
+          - name: work
+            label: Pengalaman Kerja
+            label_singular: Pekerjaan
+            widget: list
+            required: false
+            summary: "{{fields.place}} — {{fields.role}}"
+            fields:
+              - { name: place, label: Perusahaan, widget: string }
+              - { name: role, label: Posisi, widget: string }
+              - { name: period, label: Periode, widget: string }
+          - name: education
+            label: Pendidikan
+            label_singular: Pendidikan
+            widget: list
+            required: false
+            summary: "{{fields.school}}"
+            fields:
+              - { name: school, label: Sekolah / Universitas, widget: string }
+              - { name: major, label: Jurusan, widget: string }
+              - { name: period, label: Periode, widget: string }

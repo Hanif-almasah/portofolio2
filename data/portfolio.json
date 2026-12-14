@@ -1,0 +1,100 @@
+{
+  "heading": "Pengalaman & Project",
+  "sections": [
+    {
+      "title": "Digital Marketing",
+      "skill_label": "Skill",
+      "rows": [
+        {
+          "skill": "Script Writing",
+          "text": "Menyusun skrip konten video pendek (Reels/TikTok) secara end-to-end — mulai dari riset topik dan tren, menentukan angle yang relevan dengan target audiens, menulis narasi, hingga menyesuaikan gaya bahasa dan hook pembuka agar konten langsung menarik perhatian dalam 3 detik pertama"
+        },
+        {
+          "skill": "Editing Konten Video",
+          "text": "Melakukan editing video Reels menggunakan CapCut dari pemotongan footage, penyusunan alur visual, penambahan teks/subtitle animasi, sound design (musik latar + sound effect) hingga finalisasi format sesuai spesifikasi platform (rasio 9:16, durasi optimal)"
+        },
+        {
+          "skill": "Design Konten Infografis",
+          "text": "Merancang konten edukatif multi-slide menggunakan Canva mulai dari penyusunan alur informasi, desain layout per slide, pemilihan tipografi dan palet warna yang konsisten dengan brand identity, hingga finalisasi aset siap posting di Instagram"
+        }
+      ],
+      "galleries": []
+    },
+    {
+      "title": "IT Support",
+      "skill_label": "Keahlian IT",
+      "rows": [
+        {
+          "skill": "System Administration",
+          "text": "Berhasil membangun, mengonfigurasi, dan mengelola arsitektur server mandiri menggunakan **Debian Server** untuk kebutuhan **Web server, DHCP Server, DNS, dan FTP**."
+        },
+        {
+          "skill": "Network Management",
+          "text": "Mahir merancang instalasi jaringan dan melakukan manajemen bandwidth menggunakan perangkat **Mikrotik**."
+        },
+        {
+          "skill": "Web Development",
+          "text": "Mahir dalam pengembangan web menggunakan bahasa pemrograman seperti HTML, CSS, JavaScript, dan PHP."
+        },
+        {
+          "skill": "Troubleshooting",
+          "text": "Mahir dalam mendiagnosis dan menyelesaikan masalah teknis pada sistem dan jaringan. Berhasil mendiagnosis berbagai elekronik perangkat di kantor Seperti **Laptop, Printer, Router.**"
+        }
+      ],
+      "galleries": [
+        {
+          "skill": "Sertifikat",
+          "is_certificate": true,
+          "items": [
+            {
+              "image": "/img/Sertifikat/Siswa_terbaik.jpeg",
+              "caption": "Siswa Terbaik Kompetensi Teknik Komputer Jaringan",
+              "description": ""
+            },
+            {
+              "image": "/img/Sertifikat/Peringkat_3.jpeg",
+              "caption": "Peringkat 3 Kompetensi Teknik Komputer Jaringan",
+              "description": ""
+            },
+            {
+              "image": "/img/Sertifikat/Magang.jpeg",
+              "caption": "Magang di Pt.DigiHerba Nusantara",
+              "description": ""
+            },
+            {
+              "image": "/img/Sertifikat/CCNA_Switching_Routing_Wireless.png",
+              "caption": "CCNA: Switching, Routing, and Wireless Essentials (Cisco Networking Academy)",
+              "description": ""
+            },
+            {
+              "image": "/img/Sertifikat/LPKKS_Kredensial_Mikro.jpg",
+              "caption": "Sertifikat Kredensial Mikro: Switching, Routing, and Wireless Essentials (LPKKS Universitas Pamulang)",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "skill": "Project",
+          "is_certificate": false,
+          "items": [
+            {
+              "image": "/img/warnet.jpg",
+              "caption": "Membuat Website Warnet (Warung Internet)",
+              "description": "Website War_Net\nWebsite untuk menampilkan dan mengelola produk/barang bekas.\n\nTech: HTML • CSS • JavaScript • PHP\nRole: Full-stack Developer\n\nYang saya kerjakan:\n• Membuat tampilan website\n• Membuat sistem input produk\n• Membuat halaman detail produk\n• Mengembangkan fitur sesuai kebutuhan pengguna"
+            },
+            {
+              "image": "/img/ko_san.png",
+              "caption": "Membuat Website Ko-san(Kotak Saran)",
+              "description": "Website Ko-san (Kotak Saran)\nmembuat aplikasi kotak saran , untuk memudahkan warga dalam menyampaikan pendapat dengan mudah.\n\nTech: HTML • CSS • JavaScript • PHP\nRole: Full-stack Developer\n\nYang saya kerjakan:\n• Membuat tampilan website\n• Membuat halaman\n• Mengembangkan fitur sesuai kebutuhan pengguna"
+            },
+            {
+              "image": "/img/Smk_darussalam.jpg",
+              "caption": "Membuat Website profile Sekolah",
+              "description": "Website Profile Sekolah SMK Darussalam\nWebsite profil sekolah berbasis Laravel yang menyajikan informasi kegiatan, fasilitas, dan PPDB secara terstruktur.\n\nTech: Laravel • PHP • MySQL • HTML • CSS • JavaScript\nRole: Full-stack Developer\n\nYang saya kerjakan (arsitektur MVC):\n• Setup project Laravel & struktur folder MVC (Model-View-Controller)\n• Model: Eloquent ORM untuk data sekolah, berita & pendaftaran (MySQL)\n• Controller: logika & routing halaman (Home, Profil, Berita, PPDB)\n• View: template Blade untuk tampilan dinamis & konsisten antar halaman\n• Migration & Seeder: struktur database & data awal sekolah"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
