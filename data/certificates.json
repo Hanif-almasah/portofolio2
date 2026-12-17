@@ -35,6 +35,13 @@
       "issuer": "LPKKS Universitas Pamulang · FILKOM · Cisco",
       "year": "2026",
       "description": "Pelatihan 70 JP (25–30 Agustus 2026) pada program Switching, Routing, dan Wireless Essentials."
+    },
+    {
+      "image": "/img/Sertifikat/Networking_Basics_Cisco.webp",
+      "title": "Networking Basics",
+      "issuer": "Cisco Networking Academy",
+      "year": "",
+      "description": "Kursus Networking Basics dari Cisco Networking Academy: jenis jaringan, cara data dikirim dan diterima, kabel jaringan, alamat IP, serta membangun jaringan nirkabel rumahan dengan Cisco Packet Tracer."
     }
   ]
 }
