@@ -58,13 +58,13 @@
     },
     {
       "category": "it",
-      "title": "Platform Chatbot CS WhatsApp",
+      "title": "JawabPas",
       "status_label": "Development",
       "status_type": "active",
-      "image": "/img/projects/chatbot-cs.svg",
-      "image_alt": "Ilustrasi percakapan chatbot customer service",
+      "image": "/img/projects/jawabpas.webp",
+      "image_alt": "Tampilan dashboard JawabPas",
       "dashboard_frame": false,
-      "description": "Platform chatbot customer service berbasis AI untuk banyak bisnis. Bot menjawab pelanggan di WhatsApp dari data milik bisnis, lalu menyerahkan percakapan ke manusia saat diperlukan.",
+      "description": "JawabPas adalah platform chatbot customer service berbasis AI untuk banyak bisnis. Bot menjawab pelanggan di WhatsApp dari data milik bisnis, lalu menyerahkan percakapan ke manusia saat diperlukan.",
       "clusters_title": "",
       "clusters": [],
       "sections": [
