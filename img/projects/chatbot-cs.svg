@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f4f6fb"/>
+  <rect x="0" y="0" width="800" height="120" fill="#1e3a5f"/>
+  <text x="400" y="74" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="36" font-weight="800" fill="#ffffff" text-anchor="middle">CHATBOT CS</text>
+  <rect x="200" y="170" width="400" height="280" rx="16" fill="#ffffff" stroke="#2b5278" stroke-width="3"/>
+  <rect x="228" y="200" width="220" height="60" rx="14" fill="#e2e8f0"/>
+  <rect x="246" y="217" width="170" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="246" y="235" width="120" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="332" y="280" width="240" height="70" rx="14" fill="#2b5278"/>
+  <rect x="352" y="299" width="190" height="10" rx="5" fill="#9cc4d3"/>
+  <rect x="352" y="319" width="140" height="10" rx="5" fill="#9cc4d3"/>
+  <rect x="228" y="370" width="160" height="50" rx="14" fill="#e2e8f0"/>
+  <rect x="246" y="390" width="110" height="10" rx="5" fill="#94a3b8"/>
+  <text x="400" y="505" font-family="Inter, sans-serif" font-size="24" fill="#334155" text-anchor="middle" font-weight="600">Customer Service Berbasis AI</text>
+  <text x="400" y="543" font-family="Inter, sans-serif" font-size="20" fill="#94a3b8" text-anchor="middle">Laravel • Livewire • WhatsApp</text>
+</svg>

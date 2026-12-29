@@ -21,6 +21,147 @@
       "link_text": ""
     },
     {
+      "category": "it",
+      "title": "Mie Ayam Point",
+      "status_label": "Live",
+      "status_type": "live",
+      "image": "/img/projects/mie-ayam-point.webp",
+      "image_alt": "Halaman daftar warung Mie Ayam Point",
+      "dashboard_frame": false,
+      "description": "Situs publik untuk mencari, menilai, dan membagikan warung mie ayam. Bisa dipasang di HP seperti aplikasi (PWA).",
+      "clusters_title": "",
+      "clusters": [],
+      "sections": [
+        {
+          "heading": "Ruang lingkup kerja",
+          "items": [
+            "Daftar, pencarian, dan peringkat warung berdasarkan rating dan vote hype",
+            "Peta warung interaktif dengan Leaflet dan OpenStreetMap",
+            "Review yang ditulis saat offline dikirim otomatis ketika internet kembali",
+            "Hak akses diatur di database dengan Row Level Security",
+            "Halaman moderasi dan badge untuk penulis review"
+          ]
+        }
+      ],
+      "benefit": "Pencinta mie ayam bisa menemukan warung lewat rating, harga, dan lokasi di satu tempat.",
+      "gallery_label": "",
+      "gallery": [],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "PWA"
+      ],
+      "link_url": "https://mieayampoint-web.vercel.app",
+      "link_text": "mieayampoint-web.vercel.app →"
+    },
+    {
+      "category": "it",
+      "title": "Platform Chatbot CS WhatsApp",
+      "status_label": "Development",
+      "status_type": "active",
+      "image": "/img/projects/chatbot-cs.svg",
+      "image_alt": "Ilustrasi percakapan chatbot customer service",
+      "dashboard_frame": false,
+      "description": "Platform chatbot customer service berbasis AI untuk banyak bisnis. Bot menjawab pelanggan di WhatsApp dari data milik bisnis, lalu menyerahkan percakapan ke manusia saat diperlukan.",
+      "clusters_title": "",
+      "clusters": [],
+      "sections": [
+        {
+          "heading": "Ruang lingkup kerja",
+          "items": [
+            "Arsitektur multi-tenant dengan isolasi data per bisnis",
+            "Pengolahan dokumen dan tabel menjadi profil bisnis sebagai sumber jawaban",
+            "Pemeriksaan harga dan ketersediaan di setiap balasan bot",
+            "Serah terima ke tim CS dengan rotasi dan jadwal shift",
+            "Gateway WhatsApp dengan pindai QR dari dashboard"
+          ]
+        }
+      ],
+      "benefit": "Pertanyaan pelanggan dijawab dari data bisnis, sementara tim CS menangani percakapan yang butuh manusia.",
+      "gallery_label": "",
+      "gallery": [],
+      "tags": [
+        "Laravel",
+        "Livewire",
+        "MySQL",
+        "Node.js",
+        "AI API"
+      ],
+      "link_url": "",
+      "link_text": ""
+    },
+    {
+      "category": "it",
+      "title": "Analog-it",
+      "status_label": "Live",
+      "status_type": "live",
+      "image": "/img/projects/analog-it.webp",
+      "image_alt": "Halaman masuk Analog-it bergaya pixel art",
+      "dashboard_frame": false,
+      "description": "Aplikasi web untuk melihat negatif film sebagai foto jadi, langsung dari kamera atau galeri HP. Akses khusus pengguna yang punya akun.",
+      "clusters_title": "",
+      "clusters": [],
+      "sections": [
+        {
+          "heading": "Ruang lingkup kerja",
+          "items": [
+            "Konversi negatif warna, hitam-putih, dan slide langsung di browser",
+            "Pengenalan frame film lewat kamera untuk membuka kartu koleksi",
+            "Unduh dan bagikan hasil foto, termasuk format story 9:16",
+            "Halaman admin untuk mengelola kartu dan pengguna"
+          ]
+        }
+      ],
+      "benefit": "Hasil film analog bisa dilihat langsung dari HP tanpa alat scan khusus.",
+      "gallery_label": "",
+      "gallery": [],
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "link_url": "",
+      "link_text": ""
+    },
+    {
+      "category": "it",
+      "title": "Galeri UMKM",
+      "status_label": "Selesai",
+      "status_type": "done",
+      "image": "/img/projects/galeri-umkm.webp",
+      "image_alt": "Halaman utama Galeri UMKM",
+      "dashboard_frame": false,
+      "description": "Project kelompok mata kuliah Cloud Computing: katalog web untuk membantu pelaku UMKM mempromosikan produknya secara digital.",
+      "clusters_title": "",
+      "clusters": [],
+      "sections": [
+        {
+          "heading": "Ruang lingkup kerja",
+          "items": [
+            "Katalog produk dengan filter kategori",
+            "Alur pembelian yang diteruskan ke WhatsApp",
+            "Dashboard penjual untuk menambah, mengedit, dan menghapus produk",
+            "Penyimpanan data real-time dengan Firebase Firestore"
+          ]
+        }
+      ],
+      "benefit": "Pelaku UMKM punya etalase online sederhana yang terhubung langsung ke WhatsApp.",
+      "gallery_label": "",
+      "gallery": [],
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Firebase"
+      ],
+      "link_url": "https://github.com/Hanif-almasah/cloudcomputing",
+      "link_text": "github.com/Hanif-almasah/cloudcomputing →"
+    },
+    {
       "category": "dm",
       "title": "Meta Ads Account Management & Performance",
       "status_label": "Berjalan",
